@@ -2,7 +2,7 @@
 
 Бесплатная утилита для Windows: **диктовка, перевод с русского на английский и обратно, озвучка выделенного текста.** После установки голос и текст обрабатываются на компьютере. Эта сборка предназначена для личного некоммерческого использования.
 
-**[⬇ Скачать VoiceDesk для Windows (159 МБ)](https://github.com/shyrikom/VoiceDesk/releases/latest/download/VoiceDesk-Setup-Online-Packed.exe)** · [История версий](https://github.com/shyrikom/VoiceDesk/releases) · [English](#english)
+**[⬇ Скачать VoiceDesk 0.1.3 для Windows](https://github.com/shyrikom/VoiceDesk/releases/download/v0.1.3/VoiceDesk-Setup-Online-Packed.exe)** · [История версий](https://github.com/shyrikom/VoiceDesk/releases) · [English](#english)
 
 ## Установка
 
@@ -16,8 +16,10 @@
 
 | Что сделать | Как |
 | --- | --- |
-| **Надиктовать текст** | Поставьте курсор в поле ввода, зажмите боковую кнопку мыши **XButton2**, скажите фразу и отпустите кнопку. Текст вставится туда, где стоял курсор. |
+| **Надиктовать текст** | Поставьте курсор в поле ввода и удерживайте **XButton2**. Черновик появится у курсора во время речи. Готовый текст вставится после отпускания кнопки. |
+| **Печатать прямо во время речи** | Удерживайте **Ctrl + Shift + Пробел**: подтверждённые фразы вставляются на паузах в поддерживаемом поле. Для боковой кнопки этот режим включается в трее пунктом **«Вставлять прямо во время диктовки»**. В этом режиме нет команды перевода. |
 | **Сразу вставить перевод** | В русском режиме скажите, например, «Я пришлю файл завтра, переведи». Вставится английский текст. Для перевода в обратную сторону выберите **English**, говорите по-английски и закончите словом **translate**. |
+| **Подготовить реплику в Discord** | Быстро нажмите и отпустите **XButton2**, затем нажмите ещё раз с удержанием. После сигнала «Микрофон Discord выключен · говорите» скажите фразу по-русски. Отпустите кнопку, чтобы вернуть микрофон и увидеть английский текст у курсора. Работает с настольным Discord с открытым окном. |
 | **Послушать текст** | Выделите текст и нажмите вторую боковую кнопку **XButton1** или **Ctrl + Alt + F10**. Повторное нажатие остановит чтение. |
 
 Нет боковых кнопок? Назначьте свои сочетания в **Настройки → Кнопки и клавиши**. Там же можно настроить запуск с Windows; темп и громкость чтения тоже меняются в настройках. В русском режиме читает Ксения, в английском используется Heart.
@@ -33,13 +35,15 @@
 
 ## English
 
-**[⬇ Download VoiceDesk for Windows](https://github.com/shyrikom/VoiceDesk/releases/latest/download/VoiceDesk-Setup-Online-Packed.exe)** · [Release notes](https://github.com/shyrikom/VoiceDesk/releases)
+**[⬇ Download VoiceDesk 0.1.3 for Windows](https://github.com/shyrikom/VoiceDesk/releases/download/v0.1.3/VoiceDesk-Setup-Online-Packed.exe)** · [Release notes](https://github.com/shyrikom/VoiceDesk/releases)
 
 VoiceDesk is a free Windows utility that types what you say, **translates between Russian and English in both directions**, and reads selected text aloud. After setup, voice and text are processed on your PC. This build is for personal, non-commercial use.
 
 1. Download and run `VoiceDesk-Setup-Online-Packed.exe` on Windows x64. The **Source code** archives don’t contain the installer. Setup requires an internet connection and may download up to **3.5 GB** of models on a new PC. No account or separate Ollama installation is needed. The installer is unsigned, so Windows may show a warning.
 2. Open **VoiceDesk** from the Start menu. Double-click its icon near the clock to open settings, then choose **English**.
-3. **Dictate:** hold mouse button **XButton2**, speak, and release to insert text. **English → Russian:** in English mode, end with **translate**. **Russian → English:** in Russian mode, end with **переведи**.
+3. **Dictate:** hold mouse button **XButton2** to see a draft as you speak. Release to insert the final wording. **English → Russian:** in English mode, end with **translate**. **Russian → English:** in Russian mode, end with **переведи**.
 4. **Listen:** select text and press **XButton1** or **Ctrl + Alt + F10**. Press again to stop. You can change shortcuts in settings. If text wasn't pasted, use **Copy last dictation** in the tray menu.
+5. **Live typing:** hold **Ctrl + Shift + Space** to insert confirmed phrases at pauses, without the translation command. You can also enable **Type during dictation** for the side button in the tray.
+6. **Discord Speak Assist:** tap the dictation button, then press it again and hold. With the desktop Discord window open, wait for the mute confirmation, speak Russian, and release to restore your mic and see the English wording.
 
 Voice typing, translation, and reading run locally after setup. [Report an issue or suggest a feature](https://github.com/shyrikom/VoiceDesk/issues).
