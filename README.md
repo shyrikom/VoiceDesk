@@ -20,9 +20,9 @@ VoiceDesk умеет **записывать текст под диктовку, 
 
 - **Диктовка** вставляет текст в поле ввода. Для перевода перед вставкой скажите «переведи» в конце фразы. В английском режиме скажите «translate».
 - **Перевод** показывает оригинал и перевод в карточке без автоматической вставки. Можно говорить без команды. Микрофон в звонке остаётся включённым.
-- **Discord** предназначен для настольного приложения Discord. Зажмите кнопку и **дождитесь сигнала «Микрофон Discord выключен · говорите»**. Если его нет, собеседник может вас слышать. После отпускания кнопки перевод появится в карточке и в буфере обмена.
+- **Созвон** работает через виртуальный микрофон VB-CABLE с одной физической гарнитурой. [Установите VB-CABLE](https://vb-audio.com/Cable/) отдельно и перезагрузите Windows. Выберите свой настоящий микрофон в VoiceDesk, а в приложении звонка — **CABLE Output (VB-Audio Virtual Cable)**. Динамиками оставьте наушники. Удерживайте кнопку и дождитесь зелёного сигнала **«Говорите»**. После отпускания голос возвращается в звонок, а перевод появляется в карточке и буфере обмена.
 
-На вкладке **Клавиши** можно сменить кнопки и отключить двойное нажатие для Discord в режиме диктовки.
+На вкладке **Клавиши** можно сменить кнопки. Перед первым созвоном проверьте слышимость своего голоса и отключение передачи на время перевода в пробном звонке. Если сигнал исчез, прекратите говорить. Прямой захват физического микрофона другим приложением может обойти виртуальный канал.
 
 ## Чтение и словарь
 
@@ -52,7 +52,7 @@ VoiceDesk is a free Windows utility that types what you say, **translates betwee
 1. Download and run `VoiceDesk-Setup-Online-Packed.exe` on Windows x64. The **Source code** archives don’t contain the installer. Setup requires an internet connection and may download up to **3.5 GB** of models on a new PC. No account or separate Ollama installation is needed. The installer is unsigned, so Windows may show a warning.
 2. Open **VoiceDesk** from the Start menu. Double-click its icon near the clock to open settings, then choose **English**.
 3. Choose a mode in **Voice & translation** or the tray menu. Hold **XButton2** and release for the result. **Dictation** inserts text. End with **translate** in English or **переведи** in Russian to insert a translation. **Translate** shows both languages in a card without pasting or muting your mic.
-4. For **Discord** desktop calls, select **Discord** and hold **XButton2**. **Wait until the card confirms that your Discord mic is muted before speaking.** Otherwise the other person may hear you. Release to view and copy the translation automatically.
+4. For **Call** mode, install [VB-CABLE](https://vb-audio.com/Cable/) separately and restart Windows. Select your physical mic in VoiceDesk and **CABLE Output** as the mic in the calling app. Keep Call mode active throughout the call. Hold **XButton2** and wait for the green **Speak now** cue. Release to resume forwarding and see the translation. Test in a practice call before use. Direct capture of the physical mic can bypass the virtual channel.
 5. Select text and tap **XButton1** or **Ctrl + Alt + F10** to read aloud. Tap again to stop or hold to translate the selection. Tap **XButton1** over a word with no selection for dictionary results. You can change bindings in **Shortcuts**.
 
 Voice typing, translation, and reading run locally after setup. [Report an issue or suggest a feature](https://github.com/shyrikom/VoiceDesk/issues).
